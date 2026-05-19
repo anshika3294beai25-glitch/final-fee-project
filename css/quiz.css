@@ -1,0 +1,157 @@
+/* =========================
+   QUIZ PAGE FIXED LAYOUT
+========================= */
+
+.quiz-page{
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+
+    background: var(--bg-primary);
+}
+
+/* =========================
+   QUIZ CONTAINER
+========================= */
+
+.quiz-container{
+    width: 100%;
+    max-width: 850px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.quiz-header h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.quiz-header p{
+    color: var(--text-secondary);
+}
+
+/* =========================
+   QUESTION
+========================= */
+
+.quiz-question{
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* =========================
+   OPTIONS FIX (IMPORTANT)
+========================= */
+
+.quiz-options{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quiz-option{
+    padding: 18px 20px;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.quiz-option:hover{
+
+    transform: translateX(8px);
+
+    background:
+        rgba(59,130,246,0.12);
+
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 10px 30px rgba(59,130,246,0.18);
+
+}
+
+/* correct / wrong
+.quiz-option.correct{
+    background: rgba(16,185,129,0.15);
+    border-color: #10b981;
+}
+
+.quiz-option.wrong{
+    background: rgba(239,68,68,0.15);
+    border-color: #ef4444;
+} */
+.quiz-option{
+
+    padding: 18px 20px;
+
+    border-radius: 14px;
+
+    background:
+        rgba(255,255,255,0.06);
+
+    border:
+        1px solid rgba(59,130,246,0.35);
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.quiz-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 10px;
+
+    color: var(--text-secondary);
+}
+
+/* =========================
+   RESULT SCREEN
+========================= */
+
+.quiz-result{
+    text-align: center;
+}
+
+.quiz-result h2{
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.quiz-result p{
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
